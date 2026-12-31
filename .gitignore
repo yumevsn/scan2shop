@@ -17,3 +17,7 @@ local.properties
 .env
 debug.keystore
 .claude/
+.idea/
+*.jks
+*.keystore
+!debug.keystore
